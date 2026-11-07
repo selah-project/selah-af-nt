@@ -1,0 +1,358 @@
+{:lang :af,
+ :book :1-peter,
+ :chapter 4,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "605161da0802634b9f586478d7f54a1ad219d79f2cfdf5aea6e84d6df8b2864a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z",
+  17 "2026-10-10T18:48:31.672440508Z",
+  18 "2026-10-10T18:48:31.672440508Z",
+  19 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Χριστοῦ" "Christus"]
+   ["οὖν" "daarom"]
+   ["παθόντος" "geleder het"]
+   ["σαρκὶ" "vlees"]
+   ["καὶ" "en"]
+   ["ὑμεῖς" "julle"]
+   ["τὴν" "die"]
+   ["αὐτὴν" "dieselfde"]
+   ["ἔννοιαν" "gesindheid"]
+   ["ὁπλίσασθε," "wapen julle toe"]
+   ["ὅτι" "dat"]
+   ["ὁ" "die"]
+   ["παθὼν" "gelei het"]
+   ["σαρκὶ" "vlees"]
+   ["πέπαυται" "het opgehou"]
+   ["ἁμαρτίας," "sonde"]],
+  2
+  [["εἰς" "vir"]
+   ["τὸ" "die"]
+   ["μηκέτι" "nie meer"]
+   ["ἀνθρώπων" "mense"]
+   ["ἐπιθυμίαις" "begeertes"]
+   ["ἀλλὰ" "maar"]
+   ["θελήματι" "wil"]
+   ["θεοῦ" "God"]
+   ["τὸν" "die"]
+   ["ἐπίλοιπον" "oorblywende"]
+   ["ἐν" "in"]
+   ["σαρκὶ" "vlees"]
+   ["βιῶσαι" "deur te lewe"]
+   ["χρόνον." "tyd"]],
+  3
+  [["ἀρκετὸς" "genoeg"]
+   ["γὰρ" "want"]
+   ["ὁ" "die"]
+   ["παρεληλυθὼς" "verstryke"]
+   ["χρόνος" "tyd"]
+   ["τὸ" "die"]
+   ["βούλημα" "wil"]
+   ["τῶν" "die"]
+   ["ἐθνῶν" "nasies"]
+   ["κατειργάσθαι," "voltrek het"]
+   ["πεπορευμένους" "gelope het"]
+   ["ἐν" "in"]
+   ["ἀσελγείαις," "onkuisheid"]
+   ["ἐπιθυμίαις," "begeertes"]
+   ["οἰνοφλυγίαις," "dronkenskap"]
+   ["κώμοις," "uitspattighede"]
+   ["πότοις," "drinkpartye"]
+   ["καὶ" "en"]
+   ["ἀθεμίτοις" "wettelose"]
+   ["εἰδωλολατρίαις." "afgodery"]],
+  4
+  [["ἐν" "in"]
+   ["ᾧ" "dit"]
+   ["ξενίζονται" "hulle verwonder hulle"]
+   ["μὴ" "nie"]
+   ["συντρεχόντων" "mee hardloop"]
+   ["ὑμῶν" "julle"]
+   ["εἰς" "in"]
+   ["τὴν" "dieselfde"]
+   ["αὐτὴν" "dieselfde"]
+   ["τῆς" "die"]
+   ["ἀσωτίας" "losbandigheid"]
+   ["ἀνάχυσιν," "oorgawe"]
+   ["βλασφημοῦντες·" "lasteraar is"]],
+  5
+  [["οἳ" "wat"]
+   ["ἀποδώσουσιν" "sal rekenskap gee"]
+   ["λόγον" "verantwoording"]
+   ["τῷ" "die"]
+   ["ἑτοίμως" "bereid"]
+   ["ἔχοντι" "om te"]
+   ["κρῖναι" "oordeel"]
+   ["ζῶντας" "lewende"]
+   ["καὶ" "en"]
+   ["νεκρούς." "dooie"]],
+  6
+  [["εἰς" "vir"]
+   ["τοῦτο" "dit"]
+   ["γὰρ" "want"]
+   ["καὶ" "en"]
+   ["νεκροῖς" "dooies"]
+   ["εὐηγγελίσθη" "is die evangelie verkondig"]
+   ["ἵνα" "sodat"]
+   ["κριθῶσι" "hulle geoordeel kan word"]
+   ["μὲν" "wel"]
+   ["κατὰ" "volgens"]
+   ["ἀνθρώπους" "mense"]
+   ["σαρκὶ" "vlees"]
+   ["ζῶσι" "lewe hulle"]
+   ["δὲ" "maar"]
+   ["κατὰ" "volgens"]
+   ["θεὸν" "God"]
+   ["πνεύματι." "gees"]],
+  7
+  [["Πάντων" "van alles"]
+   ["δὲ" "maar"]
+   ["τὸ" "die"]
+   ["τέλος" "einde"]
+   ["ἤγγικεν." "het naby gekom"]
+   ["σωφρονήσατε" "wees bedag"]
+   ["οὖν" "derhalwe"]
+   ["καὶ" "en"]
+   ["νήψατε" "wees nugter"]
+   ["εἰς" "vir"]
+   ["προσευχάς·" "gebede"]],
+  8
+  [["πρὸ" "bo"]
+   ["πάντων" "alles"]
+   ["τὴν" "die"]
+   ["εἰς" "vir"]
+   ["ἑαυτοὺς" "mekaar"]
+   ["ἀγάπην" "liefde"]
+   ["ἐκτενῆ" "volhartige"]
+   ["ἔχοντες," "hebbende"]
+   ["ὅτι" "want"]
+   ["ἀγάπη" "liefde"]
+   ["καλύπτει" "bedek"]
+   ["πλῆθος" "menigte"]
+   ["ἁμαρτιῶν·" "sondes"]],
+  9
+  [["φιλόξενοι" "gasvry"]
+   ["εἰς" "teen"]
+   ["ἀλλήλους" "mekaar"]
+   ["ἄνευ" "sonder"]
+   ["γογγυσμοῦ·" "gemor"]],
+  10
+  [["ἕκαστος" "elkeen"]
+   ["καθὼς" "soos"]
+   ["ἔλαβεν" "het ontvang"]
+   ["χάρισμα," "genadegawe"]
+   ["εἰς" "om"]
+   ["ἑαυτοὺς" "mekaar"]
+   ["αὐτὸ" "dit"]
+   ["διακονοῦντες" "diensdoende"]
+   ["ὡς" "as"]
+   ["καλοὶ" "goeie"]
+   ["οἰκονόμοι" "huisbestuurders"]
+   ["ποικίλης" "veelvoudige"]
+   ["χάριτος" "genade"]
+   ["θεοῦ." "van God"]],
+  11
+  [["εἴ" "as"]
+   ["τις" "iemand"]
+   ["λαλεῖ," "praat"]
+   ["ὡς" "soos"]
+   ["λόγια" "woorde"]
+   ["θεοῦ·" "van God"]
+   ["εἴ" "as"]
+   ["τις" "iemand"]
+   ["διακονεῖ," "dien"]
+   ["ὡς" "soos"]
+   ["ἐξ" "uit"]
+   ["ἰσχύος" "krag"]
+   ["ἧς" "wat"]
+   ["χορηγεῖ" "verskaf"]
+   ["ὁ" "die"]
+   ["θεός·" "God"]
+   ["ἵνα" "sodat"]
+   ["ἐν" "in"]
+   ["πᾶσιν" "alles"]
+   ["δοξάζηται" "verheerlik word"]
+   ["ὁ" "die"]
+   ["θεὸς" "God"]
+   ["διὰ" "deur"]
+   ["Ἰησοῦ" "Jesus"]
+   ["Χριστοῦ," "Christus"]
+   ["ᾧ" "aan wie"]
+   ["ἐστιν" "is"]
+   ["ἡ" "die"]
+   ["δόξα" "heerlikheid"]
+   ["καὶ" "en"]
+   ["τὸ" "die"]
+   ["κράτος" "mag"]
+   ["εἰς" "tot in"]
+   ["τοὺς" "die"]
+   ["αἰῶνας" "eeue"]
+   ["τῶν" "van die"]
+   ["αἰώνων·" "eeue"]
+   ["ἀμήν." "amen"]],
+  12
+  [["Ἀγαπητοί," "Geliefdes"]
+   ["μὴ" "nie"]
+   ["ξενίζεσθε" "verbaas julle nie"]
+   ["τῇ" "die"]
+   ["ἐν" "in"]
+   ["ὑμῖν" "julle"]
+   ["πυρώσει" "vuurproef"]
+   ["πρὸς" "tot"]
+   ["πειρασμὸν" "versoeking"]
+   ["ὑμῖν" "julle"]
+   ["γινομένῃ" "wat gebeur"]
+   ["ὡς" "as"]
+   ["ξένου" "iets vreemds"]
+   ["ὑμῖν" "aan julle"]
+   ["συμβαίνοντος," "wat oorkom"]],
+  13
+  [["ἀλλὰ" "maar"]
+   ["καθὸ" "vir sover"]
+   ["κοινωνεῖτε" "deel julle"]
+   ["τοῖς" "aan die"]
+   ["τοῦ" "van die"]
+   ["Χριστοῦ" "Christus"]
+   ["παθήμασιν" "lydende"]
+   ["χαίρετε," "verheug julle"]
+   ["ἵνα" "sodat"]
+   ["καὶ" "ook"]
+   ["ἐν" "in"]
+   ["τῇ" "die"]
+   ["ἀποκαλύψει" "openbaring"]
+   ["τῆς" "van die"]
+   ["δόξης" "heerlikheid"]
+   ["αὐτοῦ" "van hom"]
+   ["χαρῆτε" "julle jul sal verheug"]
+   ["ἀγαλλιώμενοι." "jubelende"]],
+  14
+  [["εἰ" "as"]
+   ["ὀνειδίζεσθε" "julle gesmaad word"]
+   ["ἐν" "in"]
+   ["ὀνόματι" "naam"]
+   ["Χριστοῦ," "van Christus"]
+   ["μακάριοι," "salig"]
+   ["ὅτι" "omdat"]
+   ["τὸ" "die"]
+   ["τῆς" "van die"]
+   ["δόξης" "heerlikheid"]
+   ["καὶ" "en"]
+   ["τὸ" "die"]
+   ["τοῦ" "van die"]
+   ["θεοῦ" "God"]
+   ["πνεῦμα" "Gees"]
+   ["ἐφ'" "op"]
+   ["ὑμᾶς" "julle"]
+   ["ἀναπαύεται." "rus"]],
+  15
+  [["μὴ" "nie"]
+   ["γάρ" "want"]
+   ["τις" "iemand"]
+   ["ὑμῶν" "van julle"]
+   ["πασχέτω" "moet ly"]
+   ["ὡς" "as"]
+   ["φονεὺς" "moordenaar"]
+   ["ἢ" "of"]
+   ["κλέπτης" "dief"]
+   ["ἢ" "of"]
+   ["κακοποιὸς" "kwaaddoener"]
+   ["ἢ" "of"]
+   ["ὡς" "as"]
+   ["ἀλλοτριεπίσκοπος·" "bemoeial"]],
+  16
+  [["εἰ" "as"]
+   ["δὲ" "maar"]
+   ["ὡς" "as"]
+   ["Χριστιανός," "Christen"]
+   ["μὴ" "nie"]
+   ["αἰσχυνέσθω," "moet hy hom skaam nie"]
+   ["δοξαζέτω" "moet hy verheerlik"]
+   ["δὲ" "maar"]
+   ["τὸν" "die"]
+   ["θεὸν" "God"]
+   ["ἐν" "in"]
+   ["τῷ" "die"]
+   ["ὀνόματι" "naam"]
+   ["τούτῳ." "hierdie"]],
+  17
+  [["ὅτι" "want"]
+   ["καιρὸς" "die tyd"]
+   ["τοῦ" "van die"]
+   ["ἄρξασθαι" "om te begin"]
+   ["τὸ" "die"]
+   ["κρίμα" "oordeel"]
+   ["ἀπὸ" "van"]
+   ["τοῦ" "die"]
+   ["οἴκου" "huis"]
+   ["τοῦ" "van die"]
+   ["θεοῦ·" "God"]
+   ["εἰ" "as"]
+   ["δὲ" "maar"]
+   ["πρῶτον" "eerstens"]
+   ["ἀφ'" "van"]
+   ["ἡμῶν," "ons"]
+   ["τί" "wat sal"]
+   ["τὸ" "die"]
+   ["τέλος" "einde"]
+   ["τῶν" "van die"]
+   ["ἀπειθούντων" "ongehoorsames"]
+   ["τῷ" "aan die"]
+   ["τοῦ" "van die"]
+   ["θεοῦ" "God"]
+   ["εὐαγγελίῳ;" "evangelie"]],
+  18
+  [["καὶ" "en"]
+   ["εἰ" "as"]
+   ["ὁ" "die"]
+   ["δίκαιος" "regverdige"]
+   ["μόλις" "skaars"]
+   ["σῴζεται," "word gered"]
+   ["ὁ" "die"]
+   ["ἀσεβὴς" "goddelose"]
+   ["καὶ" "en"]
+   ["ἁμαρτωλὸς" "sondaar"]
+   ["ποῦ" "waar"]
+   ["φανεῖται;" "sal hy verskyn"]],
+  19
+  [["ὥστε" "sodat"]
+   ["καὶ" "ook"]
+   ["οἱ" "die"]
+   ["πάσχοντες" "wat ly"]
+   ["κατὰ" "volgens"]
+   ["τὸ" "die"]
+   ["θέλημα" "wil"]
+   ["τοῦ" "van die"]
+   ["θεοῦ" "God"]
+   ["πιστῷ" "getroue"]
+   ["κτίστῃ" "Skepper"]
+   ["παρατιθέσθωσαν" "moet hulle toevertrou"]
+   ["τὰς" "die"]
+   ["ψυχὰς" "siels"]
+   ["αὐτῶν" "hulle"]
+   ["ἐν" "in"]
+   ["ἀγαθοποιΐᾳ." "goeiedade"]]}}

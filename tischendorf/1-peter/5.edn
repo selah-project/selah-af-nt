@@ -1,0 +1,252 @@
+{:lang :af,
+ :book :1-peter,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "605161da0802634b9f586478d7f54a1ad219d79f2cfdf5aea6e84d6df8b2864a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πρεσβυτέρους" "ouderlinge"]
+   ["οὖν" "dus"]
+   ["τοὺς" "die"]
+   ["ἐν" "in"]
+   ["ὑμῖν" "julle"]
+   ["παρακαλῶ" "vermaan ek"]
+   ["ὁ" "die"]
+   ["συμπρεσβύτερος" "mede-ouderling"]
+   ["καὶ" "en"]
+   ["μάρτυς" "getuie"]
+   ["τῶν" "van die"]
+   ["τοῦ" "van die"]
+   ["Χριστοῦ" "Christus"]
+   ["παθημάτων," "lydens"]
+   ["ὁ" "die"]
+   ["καὶ" "en"]
+   ["τῆς" "van die"]
+   ["μελλούσης" "wat gaan"]
+   ["ἀποκαλύπτεσθαι" "geopenbaar word"]
+   ["δόξης" "heerlikheid"]
+   ["κοινωνός·" "deelgenoot"]],
+  2
+  [["ποιμάνατε" "weid"]
+   ["τὸ" "die"]
+   ["ἐν" "in"]
+   ["ὑμῖν" "julle"]
+   ["ποίμνιον" "kudde"]
+   ["τοῦ" "van die"]
+   ["θεοῦ," "God"]
+   ["μὴ" "nie"]
+   ["ἀναγκαστῶς" "gedwonge"]
+   ["ἀλλὰ" "maar"]
+   ["ἑκουσίως" "vrywillig"]
+   ["κατὰ" "volgens"]
+   ["θεόν," "God"]
+   ["μηδὲ" "en nie"]
+   ["αἰσχροκερδῶς" "uit winsug"]
+   ["ἀλλὰ" "maar"]
+   ["προθύμως," "gewillig"]],
+  3
+  [["μηδ'" "en nie"]
+   ["ὡς" "soos"]
+   ["κατακυριεύοντες" "wat heers oor"]
+   ["τῶν" "die"]
+   ["κλήρων" "erfdele"]
+   ["ἀλλὰ" "maar"]
+   ["τύποι" "voorbeelde"]
+   ["γινόμενοι" "wordende"]
+   ["τοῦ" "van die"]
+   ["ποιμνίου·" "kudde"]],
+  4
+  [["καὶ" "en"]
+   ["φανερωθέντος" "wanneer geopenbaar is"]
+   ["τοῦ" "die"]
+   ["ἀρχιποίμενος" "opperherder"]
+   ["κομιεῖσθε" "sal julle ontvang"]
+   ["τὸν" "die"]
+   ["ἀμαράντινον" "onverwelkbare"]
+   ["τῆς" "van die"]
+   ["δόξης" "heerlikheid"]
+   ["στέφανον." "kroon"]],
+  5
+  [["Ὁμοίως," "net so"]
+   ["νεώτεροι," "jongeres"]
+   ["ὑποτάγητε" "onderwerp julle"]
+   ["πρεσβυτέροις." "aan die ouderlinge"]
+   ["πάντες" "almal"]
+   ["δὲ" "dan"]
+   ["ἀλλήλοις" "aan mekaar"]
+   ["τὴν" "die"]
+   ["ταπεινοφροσύνην" "nederigheid"]
+   ["ἐγκομβώσασθε," "omgord julle"]
+   ["ὅτι" "omdat"]
+   ["[ὁ]" "die"]
+   ["θεὸς" "God"]
+   ["ὑπερηφάνοις" "aan die hoogmoediges"]
+   ["ἀντιτάσσεται," "stel Hy Hom teë"]
+   ["ταπεινοῖς" "aan die nederiges"]
+   ["δὲ" "maar"]
+   ["δίδωσιν" "gee Hy"]
+   ["χάριν." "genade"]],
+  6
+  [["ταπεινώθητε" "verootmoedig julle"]
+   ["οὖν" "dus"]
+   ["ὑπὸ" "onder"]
+   ["τὴν" "die"]
+   ["κραταιὰν" "sterke"]
+   ["χεῖραν" "hand"]
+   ["τοῦ" "van die"]
+   ["θεοῦ," "God"]
+   ["ἵνα" "sodat"]
+   ["ὑμᾶς" "julle"]
+   ["ὑψώσῃ" "Hy verhoog"]
+   ["ἐν" "in"]
+   ["καιρῷ," "geleentheid"]],
+  7
+  [["πᾶσαν" "alle"]
+   ["τὴν" "die"]
+   ["μέριμναν" "bekommernis"]
+   ["ὑμῶν" "van julle"]
+   ["ἐπιρίψαντες" "geworpe het"]
+   ["ἐπ'" "op"]
+   ["αὐτόν," "Hom"]
+   ["ὅτι" "omdat"]
+   ["αὐτῷ" "Hom"]
+   ["μέλει" "gaan dit aan"]
+   ["περὶ" "oor"]
+   ["ὑμῶν." "julle"]],
+  8
+  [["Νήψατε," "wees nugter"]
+   ["γρηγορήσατε." "waak"]
+   ["ὁ" "die"]
+   ["ἀντίδικος" "teëparty"]
+   ["ὑμῶν" "julle"]
+   ["διάβολος" "duiwel"]
+   ["ὡς" "soos"]
+   ["λέων" "leeu"]
+   ["ὠρυόμενος" "brullende"]
+   ["περιπατεῖ" "loop rond"]
+   ["ζητῶν" "soekende"]
+   ["τίνα" "iemand"]
+   ["καταπιεῖν·" "om te verslind"]],
+  9
+  [["ᾧ" "hom"]
+   ["ἀντίστητε" "staan teë"]
+   ["στερεοὶ" "vastende"]
+   ["τῇ" "die"]
+   ["πίστει," "geloof"]
+   ["εἰδότες" "wetende"]
+   ["τὰ" "die"]
+   ["αὐτὰ" "selfde"]
+   ["τῶν" "van die"]
+   ["παθημάτων" "lydens"]
+   ["τῇ" "die"]
+   ["ἐν" "in"]
+   ["τῷ" "die"]
+   ["κόσμῳ" "wêreld"]
+   ["ὑμῶν" "julle"]
+   ["ἀδελφότητι" "broederskap"]
+   ["ἐπιτελεῖσθαι." "volbring word"]],
+  10
+  [["ὁ" "die"]
+   ["δὲ" "maar"]
+   ["θεὸς" "God"]
+   ["πάσης" "alle"]
+   ["χάριτος," "genade"]
+   ["ὁ" "die"]
+   ["καλέσας" "geroep hebbende"]
+   ["ὑμᾶς" "julle"]
+   ["εἰς" "tot"]
+   ["τὴν" "die"]
+   ["αἰώνιον" "ewige"]
+   ["αὐτοῦ" "sy"]
+   ["δόξαν" "heerlikheid"]
+   ["ἐν" "in"]
+   ["Χριστῷ," "Christus"]
+   ["ὀλίγον" "'n bietjie"]
+   ["παθόντας" "geleden hebbende"]
+   ["αὐτὸς" "hyself"]
+   ["καταρτίσει," "sal volmaak"]
+   ["στηρίξει," "sal versterk"]
+   ["σθενώσει," "sal kragtig maak"]
+   ["θεμελιώσει." "sal fundeer"]],
+  11
+  [["αὐτῷ" "hom"]
+   ["τὸ" "die"]
+   ["κράτος" "mag"]
+   ["εἰς" "tot"]
+   ["τοὺς" "die"]
+   ["αἰῶνας" "eue"]
+   ["τῶν" "van die"]
+   ["αἰώνων," "eue"]
+   ["ἀμήν." "amen"]],
+  12
+  [["Διὰ" "Deur"]
+   ["Σιλουανοῦ" "Silwanus"]
+   ["ὑμῖν" "aan julle"]
+   ["τοῦ" "die"]
+   ["πιστοῦ" "getroue"]
+   ["ἀδελφοῦ," "broer"]
+   ["ὡς" "soos"]
+   ["λογίζομαι," "ek ag"]
+   ["δι'" "deur"]
+   ["ὀλίγων" "weinige"]
+   ["ἔγραψα," "het ek geskrywe"]
+   ["παρακαλῶν" "vermanende"]
+   ["καὶ" "en"]
+   ["ἐπιμαρτυρῶν" "betuigende"]
+   ["ταύτην" "hierdie"]
+   ["εἶναι" "te wees"]
+   ["ἀληθῆ" "waar"]
+   ["χάριν" "genade"]
+   ["τοῦ" "van die"]
+   ["θεοῦ·" "God"]
+   ["εἰς" "tot"]
+   ["ἣν" "wat"]
+   ["στῆτε." "staan julle"]],
+  13
+  [["ἀσπάζεται" "groet"]
+   ["ὑμᾶς" "julle"]
+   ["ἡ" "die"]
+   ["ἐν" "in"]
+   ["Βαβυλῶνι" "Babel"]
+   ["συνεκλεκτὴ" "medeuitverkore"]
+   ["καὶ" "en"]
+   ["Μᾶρκος" "Markus"]
+   ["ὁ" "die"]
+   ["υἱός" "seun"]
+   ["μου." "my"]],
+  14
+  [["ἀσπάσασθε" "groet"]
+   ["ἀλλήλους" "mekaar"]
+   ["ἐν" "met"]
+   ["φιλήματι" "kus"]
+   ["ἀγάπης." "van liefde"]
+   ["Εἰρήνη" "Vrede"]
+   ["ὑμῖν" "aan julle"]
+   ["πᾶσιν" "al die"]
+   ["τοῖς" "die"]
+   ["ἐν" "in"]
+   ["Χριστῷ." "Christus"]]}}

@@ -1,0 +1,265 @@
+{:lang :af,
+ :book :titus,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "71f466ebf4894531544dc2cda402a03734c707da89e7031764ca227aa24c1c65"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὑπομίμνῃσκε" "herinner hulle"]
+   ["αὐτοὺς" "hulle"]
+   ["ἀρχαῖς" "oorhede"]
+   ["ἐξουσίαις" "gesagsdraers"]
+   ["ὑποτάσσεσθαι," "onderdanig te wees"]
+   ["πειθαρχεῖν," "gesagsgehoorsaam te wees"]
+   ["πρὸς" "tot"]
+   ["πᾶν" "elke"]
+   ["ἔργον" "werk"]
+   ["ἀγαθὸν" "goeie"]
+   ["ἑτοίμους" "gereed"]
+   ["εἶναι," "om te wees"]],
+  2
+  [["μηδένα" "niemand"]
+   ["βλασφημεῖν," "te laster"]
+   ["ἀμάχους" "vredeliewend"]
+   ["εἶναι," "om te wees"]
+   ["ἐπιεικεῖς," "bedagsaam"]
+   ["πᾶσαν" "alle"]
+   ["ἐνδεικνυμένους" "toon"]
+   ["πραΰτητα" "sagmoedigheid"]
+   ["πρὸς" "teenoor"]
+   ["πάντας" "alle"]
+   ["ἀνθρώπους." "mense"]],
+  3
+  [["ἦμεν" "ons was"]
+   ["γάρ" "want"]
+   ["ποτε" "eendag"]
+   ["καὶ" "ook"]
+   ["ἡμεῖς" "ons"]
+   ["ἀνόητοι," "onverstandig"]
+   ["ἀπειθεῖς," "ongehoorsaam"]
+   ["πλανώμενοι," "dwalend"]
+   ["δουλεύοντες" "slawediend"]
+   ["ἐπιθυμίαις" "begeertes"]
+   ["καὶ" "en"]
+   ["ἡδοναῖς" "plesiere"]
+   ["ποικίλαις," "verskeie"]
+   ["ἐν" "in"]
+   ["κακίᾳ" "boosheid"]
+   ["καὶ" "en"]
+   ["φθόνῳ" "afguns"]
+   ["διάγοντες," "deurbringend"]
+   ["στυγητοί," "verhate"]
+   ["μισοῦντες" "hatend"]
+   ["ἀλλήλους." "mekaar"]],
+  4
+  [["ὅτε" "toe"]
+   ["δὲ" "egter"]
+   ["ἡ" "die"]
+   ["χρηστότης" "goedertierenheid"]
+   ["καὶ" "en"]
+   ["ἡ" "die"]
+   ["φιλανθρωπία" "mensliefde"]
+   ["ἐπεφάνη" "het verskyn"]
+   ["τοῦ" "van"]
+   ["σωτῆρος" "Verlosser"]
+   ["ἡμῶν" "ons"]
+   ["θεοῦ," "God"]],
+  5
+  [["οὐκ" "nie"]
+   ["ἐξ" "uit"]
+   ["ἔργων" "werke"]
+   ["τῶν" "die"]
+   ["ἐν" "in"]
+   ["δικαιοσύνῃ" "geregtigheid"]
+   ["ἃ" "wat"]
+   ["ἐποιήσαμεν" "ons gedoen het"]
+   ["ἡμεῖς" "ons"]
+   ["ἀλλὰ" "maar"]
+   ["κατὰ" "volgens"]
+   ["τὸ" "die"]
+   ["αὐτοῦ" "sy"]
+   ["ἔλεος" "barmhartigheid"]
+   ["ἔσωσεν" "het gered"]
+   ["ἡμᾶς" "ons"]
+   ["διὰ" "deur"]
+   ["λουτροῦ" "wassing"]
+   ["παλινγενεσίας" "wedergeboorte"]
+   ["καὶ" "en"]
+   ["ἀνακαινώσεως" "vernuwing"]
+   ["πνεύματος" "Gees"]
+   ["ἁγίου," "heilige"]],
+  6
+  [["οὗ" "wat"]
+   ["ἐξέχεεν" "uitgestort het"]
+   ["ἐφ'" "op"]
+   ["ἡμᾶς" "ons"]
+   ["πλουσίως" "ryklik"]
+   ["διὰ" "deur"]
+   ["Ἰησοῦ" "Jesus"]
+   ["Χριστοῦ" "Christus"]
+   ["τοῦ" "die"]
+   ["σωτῆρος" "Verlosser"]
+   ["ἡμῶν," "ons"]],
+  7
+  [["ἵνα" "sodat"]
+   ["δικαιωθέντες" "geregverdig"]
+   ["τῇ" "die"]
+   ["ἐκείνου" "daardie"]
+   ["χάριτι" "genade"]
+   ["κληρονόμοι" "erfgename"]
+   ["γενηθῶμεν" "ons mag word"]
+   ["κατ'" "volgens"]
+   ["ἐλπίδα" "hoop"]
+   ["ζωῆς" "lewe"]
+   ["αἰωνίου." "ewige"]],
+  8
+  [["πιστὸς" "betroubaar"]
+   ["ὁ" "die"]
+   ["λόγος," "woord"]
+   ["καὶ" "en"]
+   ["περὶ" "oor"]
+   ["τούτων" "hierdie"]
+   ["βούλομαί" "wil ek"]
+   ["σε" "jou"]
+   ["διαβεβαιοῦσθαι," "beklemtoon"]
+   ["ἵνα" "sodat"]
+   ["φροντίζωσιν" "hulle beywer"]
+   ["καλῶν" "goeie"]
+   ["ἔργων" "werke"]
+   ["προΐστασθαι" "vooropstel"]
+   ["οἱ" "die"]
+   ["πεπιστευκότες" "wat geglo het"]
+   ["θεῷ." "God"]
+   ["ταῦτά" "hierdie dinge"]
+   ["ἐστιν" "is"]
+   ["καλὰ" "goed"]
+   ["καὶ" "en"]
+   ["ὠφέλιμα" "nuttig"]
+   ["τοῖς" "vir die"]
+   ["ἀνθρώποις·" "mense"]],
+  9
+  [["μωρὰς" "dwaase"]
+   ["δὲ" "egter"]
+   ["ζητήσεις" "geskille"]
+   ["καὶ" "en"]
+   ["γενεαλογίας" "geslagsregisters"]
+   ["καὶ" "en"]
+   ["ἔριν" "twis"]
+   ["καὶ" "en"]
+   ["μάχας" "stryd"]
+   ["νομικὰς" "wettiese"]
+   ["περιΐστασο," "vermy"]
+   ["εἰσὶν" "hulle is"]
+   ["γὰρ" "want"]
+   ["ἀνωφελεῖς" "nutteloos"]
+   ["καὶ" "en"]
+   ["μάταιοι." "yers"]],
+  10
+  [["αἱρετικὸν" "ketterse"]
+   ["ἄνθρωπον" "mens"]
+   ["μετὰ" "na"]
+   ["μίαν" "een"]
+   ["καὶ" "en"]
+   ["δευτέραν" "tweede"]
+   ["νουθεσίαν" "vermaning"]
+   ["παραιτοῦ," "wys af"]],
+  11
+  [["εἰδὼς" "wetende"]
+   ["ὅτι" "dat"]
+   ["ἐξέστραπται" "is vervreemd"]
+   ["ὁ" "die"]
+   ["τοιοῦτος" "sodanige"]
+   ["καὶ" "en"]
+   ["ἁμαρτάνει," "hy sondig"]
+   ["ὢν" "terwyl hy is"]
+   ["αὐτοκατάκριτος." "selfveroordeeld"]],
+  12
+  [["Ὅταν" "wanneer"]
+   ["πέμψω" "sal ek stuur"]
+   ["Ἀρτεμᾶν" "Artemas"]
+   ["πρὸς" "na"]
+   ["σὲ" "jou"]
+   ["ἢ" "of"]
+   ["Τυχικόν," "Tugikus"]
+   ["σπούδασον" "maak jou ywerig"]
+   ["ἐλθεῖν" "om te kom"]
+   ["πρός" "na"]
+   ["με" "my"]
+   ["εἰς" "na"]
+   ["Νικόπολιν," "Nikopolis"]
+   ["ἐκεῖ" "daar"]
+   ["γὰρ" "want"]
+   ["κέκρικα" "ek het besluit"]
+   ["παραχειμάσαι." "om te oorwinter"]],
+  13
+  [["Ζηνᾶν" "Senas"]
+   ["τὸν" "die"]
+   ["νομικὸν" "wetsgeleerde"]
+   ["καὶ" "en"]
+   ["Ἀπολλῶν" "Apollos"]
+   ["σπουδαίως" "yweriglik"]
+   ["πρόπεμψον," "reis hulle vooruit"]
+   ["ἵνα" "sodat"]
+   ["μηδὲν" "niks"]
+   ["αὐτοῖς" "aan hulle"]
+   ["λείπῃ." "ontbreek"]],
+  14
+  [["μανθανέτωσαν" "laat hulle leer"]
+   ["δὲ" "maar"]
+   ["καὶ" "ook"]
+   ["οἱ" "die"]
+   ["ἡμέτεροι" "ons s'n"]
+   ["καλῶν" "van goeie"]
+   ["ἔργων" "werke"]
+   ["προΐστασθαι" "om voor te staan"]
+   ["εἰς" "tot"]
+   ["τὰς" "die"]
+   ["ἀναγκαίας" "noodsaaklike"]
+   ["χρείας," "behoeftes"]
+   ["ἵνα" "sodat"]
+   ["μὴ" "nie"]
+   ["ὦσιν" "hulle mag wees"]
+   ["ἄκαρποι." "onvrugbaar"]],
+  15
+  [["Ἀσπάζονταί" "hulle groet"]
+   ["σε" "jou"]
+   ["οἱ" "die"]
+   ["μετ'" "met"]
+   ["ἐμοῦ" "my"]
+   ["πάντες." "almal"]
+   ["ἄσπασαι" "groet"]
+   ["τοὺς" "die"]
+   ["φιλοῦντας" "die wat liefhet"]
+   ["ἡμᾶς" "ons"]
+   ["ἐν" "in"]
+   ["πίστει." "geloof"]
+   ["Ἡ" "Die"]
+   ["χάρις" "genade"]
+   ["μετὰ" "met"]
+   ["πάντων" "almal"]
+   ["ὑμῶν." "van julle"]]}}

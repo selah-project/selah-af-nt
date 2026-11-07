@@ -1,0 +1,263 @@
+{:lang :af,
+ :book :1-corinthians,
+ :chapter 5,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "264a139613e3627fb966cf8e63315e239abb6ac0d1fa6edfe715897ba3c8230e"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Ὅλως" "heeltemal"]
+   ["ἀκούεται" "daar word gehoor"]
+   ["ἐν" "in"]
+   ["ὑμῖν" "julle"]
+   ["πορνεία," "hoerery"]
+   ["καὶ" "en"]
+   ["τοιαύτη" "sodanige"]
+   ["πορνεία" "hoerery"]
+   ["ἥτις" "so 'n"]
+   ["οὐδὲ" "selfs nie"]
+   ["ἐν" "onder"]
+   ["τοῖς" "die"]
+   ["ἔθνεσιν," "nasies"]
+   ["ὥστε" "sodat"]
+   ["γυναῖκά" "'n vrou"]
+   ["τινα" "een of ander"]
+   ["τοῦ" "van die"]
+   ["πατρὸς" "vader"]
+   ["ἔχειν." "te hê"]],
+  2
+  [["καὶ" "en"]
+   ["ὑμεῖς" "julle"]
+   ["πεφυσιωμένοι" "opgeblasenes"]
+   ["ἐστέ," "is"]
+   ["καὶ" "en"]
+   ["οὐχὶ" "nie"]
+   ["μᾶλλον" "eerder"]
+   ["ἐπενθήσατε," "het julle nie getreur"]
+   ["ἵνα" "sodat"]
+   ["ἀρθῇ" "weggeneem word"]
+   ["ἐκ" "uit"]
+   ["μέσου" "die middel"]
+   ["ὑμῶν" "van julle"]
+   ["ὁ" "die"]
+   ["τὸ" "die"]
+   ["ἔργον" "daad"]
+   ["τοῦτο" "dié"]
+   ["πράξας;" "wat dit gedoen het"]],
+  3
+  [["ἐγὼ" "ek"]
+   ["μὲν" "wel"]
+   ["γάρ," "want"]
+   ["ἀπὼν" "afwesig"]
+   ["τῷ" "die"]
+   ["σώματι" "liggaam"]
+   ["παρὼν" "teenwoordig"]
+   ["δὲ" "maar"]
+   ["τῷ" "die"]
+   ["πνεύματι," "gees"]
+   ["ἤδη" "reeds"]
+   ["κέκρικα" "het ek geoordeel"]
+   ["ὡς" "soos"]
+   ["παρὼν" "teenwoordig"]
+   ["τὸν" "die"]
+   ["οὕτως" "só"]
+   ["τοῦτο" "dié"]
+   ["κατεργασάμενον" "wat dit gedoen het"]],
+  4
+  [["ἐν" "in"]
+   ["τῷ" "die"]
+   ["ὀνόματι" "naam"]
+   ["τοῦ" "van die"]
+   ["κυρίου" "Here"]
+   ["Ἰησοῦ," "Jesus"]
+   ["συναχθέντων" "saamgekom"]
+   ["ὑμῶν" "van julle"]
+   ["καὶ" "en"]
+   ["τοῦ" "die"]
+   ["ἐμοῦ" "my"]
+   ["πνεύματος" "gees"]
+   ["σὺν" "saam met"]
+   ["τῇ" "die"]
+   ["δυνάμει" "krag"]
+   ["τοῦ" "van die"]
+   ["κυρίου" "Here"]
+   ["ἡμῶν" "ons"]
+   ["Ἰησοῦ," "Jesus"]],
+  5
+  [["παραδοῦναι" "oor te lewer"]
+   ["τὸν" "die"]
+   ["τοιοῦτον" "sodanige"]
+   ["τῷ" "die"]
+   ["σατανᾷ" "Satan"]
+   ["εἰς" "tot"]
+   ["ὄλεθρον" "ondergang"]
+   ["τῆς" "die"]
+   ["σαρκός," "vlees"]
+   ["ἵνα" "sodat"]
+   ["τὸ" "die"]
+   ["πνεῦμα" "gees"]
+   ["σωθῇ" "gered mag word"]
+   ["ἐν" "in"]
+   ["τῇ" "die"]
+   ["ἡμέρᾳ" "dag"]
+   ["τοῦ" "van die"]
+   ["κυρίου" "Here"]
+   ["Ἰησοῦ." "Jesus"]],
+  6
+  [["Οὐ" "nie"]
+   ["καλὸν" "goed"]
+   ["τὸ" "die"]
+   ["καύχημα" "roem"]
+   ["ὑμῶν." "julle"]
+   ["οὐκ" "nie"]
+   ["οἴδατε" "weet julle"]
+   ["ὅτι" "dat"]
+   ["μικρὰ" "klein"]
+   ["ζύμη" "gesel"]
+   ["ὅλον" "die hele"]
+   ["τὸ" "die"]
+   ["φύραμα" "deeg"]
+   ["ζυμοῖ;" "deursuur"]],
+  7
+  [["ἐκκαθάρατε" "suiver uit"]
+   ["τὴν" "die"]
+   ["παλαιὰν" "ou"]
+   ["ζύμην," "gesel"]
+   ["ἵνα" "sodat"]
+   ["ἦτε" "julle mag wees"]
+   ["νέον" "nuwe"]
+   ["φύραμα," "deeg"]
+   ["καθώς" "soos"]
+   ["ἐστε" "julle is"]
+   ["ἄζυμοι·" "ongesuurd"]
+   ["καὶ" "en"]
+   ["γὰρ" "want"]
+   ["τὸ" "die"]
+   ["πάσχα" "Pasga"]
+   ["ἡμῶν" "ons"]
+   ["ἐτύθη" "geslag is"]
+   ["Χριστός·" "Christus"]],
+  8
+  [["ὥστε" "sodat"]
+   ["ἑορτάζωμεν," "laat ons feesvier"]
+   ["μὴ" "nie"]
+   ["ἐν" "in"]
+   ["ζύμῃ" "gesel"]
+   ["παλαιᾷ" "ou"]
+   ["μηδὲ" "ook nie"]
+   ["ἐν" "in"]
+   ["ζύμῃ" "gesel"]
+   ["κακίας" "van boosheid"]
+   ["καὶ" "en"]
+   ["πονηρίας," "van kwaadheid"]
+   ["ἀλλ'" "maar"]
+   ["ἐν" "in"]
+   ["ἀζύμοις" "ongesuurdes"]
+   ["εἰλικρινίας" "van reinheid"]
+   ["καὶ" "en"]
+   ["ἀληθείας." "van waarheid"]],
+  9
+  [["Ἔγραψα" "ek het geskryf"]
+   ["ὑμῖν" "aan julle"]
+   ["ἐν" "in"]
+   ["τῇ" "die"]
+   ["ἐπιστολῇ" "brief"]
+   ["μὴ" "nie"]
+   ["συναναμίγνυσθαι" "om te meng onder"]
+   ["πόρνοις," "hoereerders"]],
+  10
+  [["οὐ" "nie"]
+   ["πάντως" "geheel en al"]
+   ["τοῖς" "die"]
+   ["πόρνοις" "hoereerders"]
+   ["τοῦ" "van die"]
+   ["κόσμου" "wêreld"]
+   ["τούτου" "hiervan"]
+   ["ἢ" "of"]
+   ["τοῖς" "die"]
+   ["πλεονέκταις" "gierigaards"]
+   ["καὶ" "en"]
+   ["ἅρπαξιν" "rowers"]
+   ["ἢ" "of"]
+   ["εἰδωλολάτραις," "afgodedienaars"]
+   ["ἐπεὶ" "aangesien"]
+   ["ὠφείλετε" "julle sou dan"]
+   ["ἄρα" "dus"]
+   ["ἐκ" "uit"]
+   ["τοῦ" "die"]
+   ["κόσμου" "wêreld"]
+   ["ἐξελθεῖν." "moet uitgaan"]],
+  11
+  [["νυνὶ" "nou"]
+   ["δὲ" "maar"]
+   ["ἔγραψα" "het ek geskryf"]
+   ["ὑμῖν" "aan julle"]
+   ["μὴ" "nie"]
+   ["συναναμίγνυσθαι" "om te meng onder"]
+   ["ἐάν" "as"]
+   ["τις" "iemand"]
+   ["ἀδελφὸς" "broer"]
+   ["ὀνομαζόμενος" "genaamd"]
+   ["ᾖ" "is"]
+   ["πόρνος" "hoereerder"]
+   ["ἢ" "of"]
+   ["πλεονέκτης" "gierigaard"]
+   ["ἢ" "of"]
+   ["εἰδωλολάτρης" "afgodedienaar"]
+   ["ἢ" "of"]
+   ["λοίδορος" "lasteraar"]
+   ["ἢ" "of"]
+   ["μέθυσος" "dronkaard"]
+   ["ἢ" "of"]
+   ["ἅρπαξ," "rower"]
+   ["τῷ" "die"]
+   ["τοιούτῳ" "sulke"]
+   ["μηδὲ" "nie eens"]
+   ["συνεσθίειν." "om saam te eet"]],
+  12
+  [["τί" "wat"]
+   ["γάρ" "want"]
+   ["μοι" "my"]
+   ["τοὺς" "die"]
+   ["ἔξω" "buite"]
+   ["κρίνειν;" "om te oordeel"]
+   ["οὐχὶ" "is dit dan nie"]
+   ["τοὺς" "die"]
+   ["ἔσω" "binne"]
+   ["ὑμεῖς" "julle"]
+   ["κρίνετε;" "oordeel"]],
+  13
+  [["τοὺς" "die"]
+   ["δὲ" "maar"]
+   ["ἔξω" "buite"]
+   ["ὁ" "die"]
+   ["θεὸς" "God"]
+   ["κρινεῖ." "sal oordeel"]
+   ["ἐξάρατε" "verwyder"]
+   ["τὸν" "die"]
+   ["πονηρὸν" "bose"]
+   ["ἐξ" "uit"]
+   ["ὑμῶν" "julle"]
+   ["αὐτῶν." "hulle"]]}}

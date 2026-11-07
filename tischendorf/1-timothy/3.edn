@@ -1,0 +1,254 @@
+{:lang :af,
+ :book :1-timothy,
+ :chapter 3,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "3d70a8c47edb2c147795b1d76a8f85d1fbc420981670f5c3f7916386859e540a"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Πιστὸς" "betroubare"]
+   ["ὁ" "die"]
+   ["λόγος·" "woord"]
+   ["εἴ" "as"]
+   ["τις" "iemand"]
+   ["ἐπισκοπῆς" "van opsigtouerskap"]
+   ["ὀρέγεται," "verlang"]
+   ["καλοῦ" "goeie"]
+   ["ἔργου" "werk"]
+   ["ἐπιθυμεῖ." "streef hy na"]],
+  2
+  [["δεῖ" "dit is nodig"]
+   ["οὖν" "dus"]
+   ["τὸν" "die"]
+   ["ἐπίσκοπον" "opsigtouer"]
+   ["ἀνεπίλημπτον" "onberispelik"]
+   ["εἶναι," "om te wees"]
+   ["μιᾶς" "van een"]
+   ["γυναικὸς" "vrou"]
+   ["ἄνδρα," "man"]
+   ["νηφάλιον," "nuchter"]
+   ["σώφρονα," "bedagsaam"]
+   ["κόσμιον," "welgemanierd"]
+   ["φιλόξενον," "gasvry"]
+   ["διδακτικόν," "geskik om te leer"]],
+  3
+  [["μὴ" "nie"]
+   ["πάροινον," "aan drank geheg"]
+   ["μὴ" "nie"]
+   ["πλήκτην," "vegter"]
+   ["ἀλλὰ" "maar"]
+   ["ἐπιεικῆ," "sagmoedig"]
+   ["ἄμαχον," "vredeliewend"]
+   ["ἀφιλάργυρον," "nie lief vir geld nie"]],
+  4
+  [["τοῦ" "van die"]
+   ["ἰδίου" "eie"]
+   ["οἴκου" "huis"]
+   ["καλῶς" "goed"]
+   ["προϊστάμενον," "voorsitter synde"]
+   ["τέκνα" "kinders"]
+   ["ἔχοντα" "hebbende"]
+   ["ἐν" "in"]
+   ["ὑποταγῇ" "onderdanigheid"]
+   ["μετὰ" "met"]
+   ["πάσης" "volle"]
+   ["σεμνότητος·" "waardigheid"]],
+  5
+  [["εἰ" "as"]
+   ["δέ" "maar"]
+   ["τις" "iemand"]
+   ["τοῦ" "van die"]
+   ["ἰδίου" "eie"]
+   ["οἴκου" "huis"]
+   ["προστῆναι" "sal voorsit"]
+   ["οὐκ" "nie"]
+   ["οἶδεν," "weet hy"]
+   ["πῶς" "hoe"]
+   ["ἐκκλησίας" "van die gemeente"]
+   ["θεοῦ" "van God"]
+   ["ἐπιμελήσεται;" "sal hy sorg"]],
+  6
+  [["μὴ" "nie"]
+   ["νεόφυτον," "nuwe bekeerling"]
+   ["ἵνα" "sodat"]
+   ["μὴ" "nie"]
+   ["τυφωθεὶς" "opgeblaas synde"]
+   ["εἰς" "in"]
+   ["κρίμα" "oordeel"]
+   ["ἐμπέσῃ" "sal val"]
+   ["τοῦ" "van die"]
+   ["διαβόλου." "duivel"]],
+  7
+  [["δεῖ" "dit is nodig"]
+   ["δὲ" "ook"]
+   ["καὶ" "en"]
+   ["μαρτυρίαν" "getuienis"]
+   ["καλὴν" "goeie"]
+   ["ἔχειν" "om te hê"]
+   ["ἀπὸ" "van"]
+   ["τῶν" "die"]
+   ["ἔξωθεν," "van buite"]
+   ["ἵνα" "sodat"]
+   ["μὴ" "nie"]
+   ["εἰς" "in"]
+   ["ὀνειδισμὸν" "smaad"]
+   ["ἐμπέσῃ" "sal val"]
+   ["καὶ" "en"]
+   ["παγίδα" "strik"]
+   ["τοῦ" "van die"]
+   ["διαβόλου." "duivel"]],
+  8
+  [["διακόνους" "diakens"]
+   ["ὡσαύτως" "net so"]
+   ["σεμνούς," "eerbaar"]
+   ["μὴ" "nie"]
+   ["διλόγους," "tweeslagtig"]
+   ["μὴ" "nie"]
+   ["οἴνῳ" "wyn"]
+   ["πολλῷ" "baie"]
+   ["προσέχοντας," "hulle houdend aan"]
+   ["μὴ" "nie"]
+   ["αἰσχροκερδεῖς," "winsugtig"]],
+  9
+  [["ἔχοντας" "houdende"]
+   ["τὸ" "die"]
+   ["μυστήριον" "geheimenis"]
+   ["τῆς" "van die"]
+   ["πίστεως" "geloof"]
+   ["ἐν" "in"]
+   ["καθαρᾷ" "suiwere"]
+   ["συνειδήσει." "gewete"]],
+  10
+  [["καὶ" "en"]
+   ["οὗτοι" "hulle"]
+   ["δὲ" "ook"]
+   ["δοκιμαζέσθωσαν" "laat hulle eers beproef word"]
+   ["πρῶτον," "eerstens"]
+   ["εἶτα" "daarna"]
+   ["διακονείτωσαν" "laat hulle dien"]
+   ["ἀνέγκλητοι" "onberispelik"]
+   ["ὄντες." "synde"]],
+  11
+  [["γυναῖκας" "vroue"]
+   ["ὡσαύτως" "net so"]
+   ["σεμνάς," "eerbaar"]
+   ["μὴ" "nie"]
+   ["διαβόλους," "lasteraars"]
+   ["νηφαλίους," "nuchter"]
+   ["πιστὰς" "getrou"]
+   ["ἐν" "in"]
+   ["πᾶσιν." "alles"]],
+  12
+  [["διάκονοι" "diakens"]
+   ["ἔστωσαν" "laat hulle wees"]
+   ["μιᾶς" "van een"]
+   ["γυναικὸς" "vrou"]
+   ["ἄνδρες," "mans"]
+   ["τέκνων" "kinders"]
+   ["καλῶς" "goed"]
+   ["προϊστάμενοι" "voorsitters synde"]
+   ["καὶ" "en"]
+   ["τῶν" "van die"]
+   ["ἰδίων" "eie"]
+   ["οἴκων·" "huise"]],
+  13
+  [["οἱ" "die"]
+   ["γὰρ" "want"]
+   ["καλῶς" "goed"]
+   ["διακονήσαντες" "gedien het"]
+   ["βαθμὸν" "rang"]
+   ["ἑαυτοῖς" "vir hulleself"]
+   ["καλὸν" "goeie"]
+   ["περιποιοῦνται" "verwerf hulle"]
+   ["καὶ" "en"]
+   ["πολλὴν" "groot"]
+   ["παρρησίαν" "vrymoedigheid"]
+   ["ἐν" "in"]
+   ["πίστει" "geloof"]
+   ["τῇ" "die"]
+   ["ἐν" "in"]
+   ["Χριστῷ" "Christus"]
+   ["Ἰησοῦ." "Jesus"]],
+  14
+  [["Ταῦτά" "Hierdie dinge"]
+   ["σοι" "aan jou"]
+   ["γράφω," "skryf ek"]
+   ["ἐλπίζων" "terwyl ek hoop"]
+   ["ἐλθεῖν" "om te kom"]
+   ["πρὸς" "na"]
+   ["σὲ" "jou"]
+   ["τάχιον·" "gouer"]],
+  15
+  [["ἐὰν" "as"]
+   ["δὲ" "egter"]
+   ["βραδύνω," "vertraag ek"]
+   ["ἵνα" "sodat"]
+   ["εἰδῇς" "jy mag weet"]
+   ["πῶς" "hoe"]
+   ["δεῖ" "dit nodig is"]
+   ["ἐν" "in"]
+   ["οἴκῳ" "huis"]
+   ["θεοῦ" "van God"]
+   ["ἀναστρέφεσθαι," "om te gedra"]
+   ["ἥτις" "wat"]
+   ["ἐστὶν" "is"]
+   ["ἐκκλησία" "gemeente"]
+   ["θεοῦ" "van God"]
+   ["ζῶντος," "lewende"]
+   ["στῦλος" "pilaar"]
+   ["καὶ" "en"]
+   ["ἑδραίωμα" "grondslag"]
+   ["τῆς" "van die"]
+   ["ἀληθείας." "waarheid"]],
+  16
+  [["καὶ" "En"]
+   ["ὁμολογουμένως" "onbetwisbaar"]
+   ["μέγα" "groot"]
+   ["ἐστὶν" "is"]
+   ["τὸ" "die"]
+   ["τῆς" "van die"]
+   ["εὐσεβείας" "godsaligheid"]
+   ["μυστήριον·" "geheimenis"]
+   ["ὃς" "wat"]
+   ["ἐφανερώθη" "geopenbaar is"]
+   ["ἐν" "in"]
+   ["σαρκί," "vlees"]
+   ["ἐδικαιώθη" "geregverdig is"]
+   ["ἐν" "in"]
+   ["πνεύματι," "Gees"]
+   ["ὤφθη" "verskyn het"]
+   ["ἀγγέλοις," "aan engele"]
+   ["ἐκηρύχθη" "gepreek is"]
+   ["ἐν" "onder"]
+   ["ἔθνεσιν," "nasies"]
+   ["ἐπιστεύθη" "geglow is"]
+   ["ἐν" "in"]
+   ["κόσμῳ," "wêreld"]
+   ["ἀνελήμφθη" "opgeneem is"]
+   ["ἐν" "in"]
+   ["δόξῃ." "heerlikheid"]]}}

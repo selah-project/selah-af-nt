@@ -1,0 +1,298 @@
+{:lang :af,
+ :book :titus,
+ :chapter 1,
+ :source
+ "Tischendorf 8th ed. (1869), MorphGNT word-per-line transcription v1.4 — one gloss per token",
+ :model "glm-5.3",
+ :runs
+ {"2026-10-10T18:48:31.672440508Z"
+  {:model "glm-5.3",
+   :prompt-version "2026-10-10.8",
+   :validator-version "2026-10-10.5",
+   :source-fingerprint
+   "71f466ebf4894531544dc2cda402a03734c707da89e7031764ca227aa24c1c65"}},
+ :receipts
+ {1 "2026-10-10T18:48:31.672440508Z",
+  2 "2026-10-10T18:48:31.672440508Z",
+  3 "2026-10-10T18:48:31.672440508Z",
+  4 "2026-10-10T18:48:31.672440508Z",
+  5 "2026-10-10T18:48:31.672440508Z",
+  6 "2026-10-10T18:48:31.672440508Z",
+  7 "2026-10-10T18:48:31.672440508Z",
+  8 "2026-10-10T18:48:31.672440508Z",
+  9 "2026-10-10T18:48:31.672440508Z",
+  10 "2026-10-10T18:48:31.672440508Z",
+  11 "2026-10-10T18:48:31.672440508Z",
+  12 "2026-10-10T18:48:31.672440508Z",
+  13 "2026-10-10T18:48:31.672440508Z",
+  14 "2026-10-10T18:48:31.672440508Z",
+  15 "2026-10-10T18:48:31.672440508Z",
+  16 "2026-10-10T18:48:31.672440508Z"},
+ :state :generated,
+ :verses
+ {1
+  [["Παῦλος" "Paulus"]
+   ["δοῦλος" "dienaar"]
+   ["θεοῦ," "van God"]
+   ["ἀπόστολος" "apostel"]
+   ["δὲ" "en"]
+   ["Ἰησοῦ" "van Jesus"]
+   ["Χριστοῦ" "Christus"]
+   ["κατὰ" "volgens"]
+   ["πίστιν" "geloof"]
+   ["ἐκλεκτῶν" "van uitverkorenes"]
+   ["θεοῦ" "van God"]
+   ["καὶ" "en"]
+   ["ἐπίγνωσιν" "kennis"]
+   ["ἀληθείας" "van waarheid"]
+   ["τῆς" "die"]
+   ["κατ'" "volgens"]
+   ["εὐσέβειαν" "godsvrug"]],
+  2
+  [["ἐπ'" "op"]
+   ["ἐλπίδι" "hoop"]
+   ["ζωῆς" "van lewe"]
+   ["αἰωνίου," "ewige"]
+   ["ἣν" "wat"]
+   ["ἐπηγγείλατο" "beloof het"]
+   ["ὁ" "die"]
+   ["ἀψευδὴς" "onleuenagtige"]
+   ["θεὸς" "God"]
+   ["πρὸ" "voor"]
+   ["χρόνων" "tye"]
+   ["αἰωνίων," "ewige"]],
+  3
+  [["ἐφανέρωσεν" "geopenbaar het"]
+   ["δὲ" "maar"]
+   ["καιροῖς" "in tye"]
+   ["ἰδίοις" "eie"]
+   ["τὸν" "die"]
+   ["λόγον" "woord"]
+   ["αὐτοῦ" "van hom"]
+   ["ἐν" "in"]
+   ["κηρύγματι" "verkondiging"]
+   ["ὃ" "wat"]
+   ["ἐπιστεύθην" "toevertrou is"]
+   ["ἐγὼ" "ek"]
+   ["κατ'" "volgens"]
+   ["ἐπιταγὴν" "bevel"]
+   ["τοῦ" "van die"]
+   ["σωτῆρος" "redder"]
+   ["ἡμῶν" "ons"]
+   ["θεοῦ," "God"]],
+  4
+  [["Τίτῳ" "aan Titus"]
+   ["γνησίῳ" "egte"]
+   ["τέκνῳ" "kind"]
+   ["κατὰ" "volgens"]
+   ["κοινὴν" "gemeenskaplike"]
+   ["πίστιν·" "geloof"]
+   ["χάρις" "genade"]
+   ["καὶ" "en"]
+   ["εἰρήνη" "vrede"]
+   ["ἀπὸ" "van"]
+   ["θεοῦ" "God"]
+   ["πατρὸς" "Vader"]
+   ["καὶ" "en"]
+   ["Χριστοῦ" "Christus"]
+   ["Ἰησοῦ" "Jesus"]
+   ["τοῦ" "die"]
+   ["σωτῆρος" "redder"]
+   ["ἡμῶν." "ons"]],
+  5
+  [["Τούτου" "hiervoor"]
+   ["χάριν" "ter wille van"]
+   ["ἀπέλιπόν" "agtergelaat het"]
+   ["σε" "jou"]
+   ["ἐν" "in"]
+   ["Κρήτῃ," "Kreta"]
+   ["ἵνα" "sodat"]
+   ["τὰ" "die"]
+   ["λείποντα" "ontbrekende"]
+   ["ἐπιδιορθώσῃ" "reg sal maak"]
+   ["καὶ" "en"]
+   ["καταστήσῃς" "aanstel"]
+   ["κατὰ" "per"]
+   ["πόλιν" "stad"]
+   ["πρεσβυτέρους," "ouderlinge"]
+   ["ὡς" "soos"]
+   ["ἐγώ" "ek"]
+   ["σοι" "jou"]
+   ["διεταξάμην," "voorgeskryf het"]],
+  6
+  [["εἴ" "as"]
+   ["τίς" "iemand"]
+   ["ἐστιν" "is"]
+   ["ἀνέγκλητος," "onberispelik"]
+   ["μιᾶς" "een"]
+   ["γυναικὸς" "vrou"]
+   ["ἀνήρ," "man"]
+   ["τέκνα" "kinders"]
+   ["ἔχων" "hebbend"]
+   ["πιστά," "gelowige"]
+   ["μὴ" "nie"]
+   ["ἐν" "in"]
+   ["κατηγορίᾳ" "aanklag"]
+   ["ἀσωτίας" "van uitspatigheid"]
+   ["ἢ" "of"]
+   ["ἀνυπότακτα." "ongehoorsaam"]],
+  7
+  [["δεῖ" "dit is nodig"]
+   ["γὰρ" "want"]
+   ["τὸν" "die"]
+   ["ἐπίσκοπον" "opsiener"]
+   ["ἀνέγκλητον" "onberispelik"]
+   ["εἶναι" "te wees"]
+   ["ὡς" "as"]
+   ["θεοῦ" "van God"]
+   ["οἰκονόμον," "huishouders"]
+   ["μὴ" "nie"]
+   ["αὐθάδη," "eiewillig"]
+   ["μὴ" "nie"]
+   ["ὀργίλον," "grouagtig"]
+   ["μὴ" "nie"]
+   ["πάροινον," "wynsuipend"]
+   ["μὴ" "nie"]
+   ["πλήκτην," "slaner"]
+   ["μὴ" "nie"]
+   ["αἰσχροκερδῆ," "winsgierig"]],
+  8
+  [["ἀλλὰ" "maar"]
+   ["φιλόξενον," "gasvry"]
+   ["φιλάγαθον," "liefdevol teenoor wat goed is"]
+   ["σώφρονα," "bedagsaam"]
+   ["δίκαιον," "regverdig"]
+   ["ὅσιον," "vroom"]
+   ["ἐγκρατῆ," "selfbeheersd"]],
+  9
+  [["ἀντεχόμενον" "vashouend aan"]
+   ["τοῦ" "die"]
+   ["κατὰ" "volgens"]
+   ["τὴν" "die"]
+   ["διδαχὴν" "leer"]
+   ["πιστοῦ" "betroubare"]
+   ["λόγου," "woord"]
+   ["ἵνα" "sodat"]
+   ["δυνατὸς" "in staat"]
+   ["ᾖ" "hy mag wees"]
+   ["καὶ" "en"]
+   ["παρακαλεῖν" "te vermaan"]
+   ["ἐν" "in"]
+   ["τῇ" "die"]
+   ["διδασκαλίᾳ" "lering"]
+   ["τῇ" "die"]
+   ["ὑγιαινούσῃ" "gesonde"]
+   ["καὶ" "en"]
+   ["τοὺς" "die"]
+   ["ἀντιλέγοντας" "teensprekers"]
+   ["ἐλέγχειν." "te weerlê"]],
+  10
+  [["Εἰσὶν" "hulle is"]
+   ["γὰρ" "want"]
+   ["πολλοὶ" "baie"]
+   ["ἀνυπότακτοι," "ongehoorsames"]
+   ["ματαιολόγοι" "ydele praters"]
+   ["καὶ" "en"]
+   ["φρεναπάται," "verleiers"]
+   ["μάλιστα" "veral"]
+   ["οἱ" "die"]
+   ["ἐκ" "uit"]
+   ["τῆς" "die"]
+   ["περιτομῆς," "besnydenis"]],
+  11
+  [["οὓς" "hulle wat"]
+   ["δεῖ" "dit is nodig"]
+   ["ἐπιστομίζειν," "om die mond te snoer"]
+   ["οἵτινες" "sulke wat"]
+   ["ὅλους" "hele"]
+   ["οἴκους" "huise"]
+   ["ἀνατρέπουσιν" "ondersteur hulle"]
+   ["διδάσκοντες" "terwyl hulle leer"]
+   ["ἃ" "wat"]
+   ["μὴ" "nie"]
+   ["δεῖ" "dit is nodig"]
+   ["αἰσχροῦ" "skandelike"]
+   ["κέρδους" "wins"]
+   ["χάριν." "ter wille van"]],
+  12
+  [["εἶπέν" "gesê het"]
+   ["τις" "iemand"]
+   ["ἐξ" "uit"]
+   ["αὐτῶν," "hulle"]
+   ["ἴδιος" "eie"]
+   ["αὐτῶν" "hulle"]
+   ["προφήτης," "profeet"]
+   ["Κρῆτες" "Kretense"]
+   ["ἀεὶ" "altyd"]
+   ["ψεῦσται," "leuenaars"]
+   ["κακὰ" "slegte"]
+   ["θηρία," "wildediere"]
+   ["γαστέρες" "mae"]
+   ["ἀργαί." "luie"]],
+  13
+  [["ἡ" "die"]
+   ["μαρτυρία" "getuienis"]
+   ["αὕτη" "hierdie"]
+   ["ἐστὶν" "is"]
+   ["ἀληθής." "waar"]
+   ["δι'" "deur"]
+   ["ἣν" "watter"]
+   ["αἰτίαν" "rede"]
+   ["ἔλεγχε" "berispe"]
+   ["αὐτοὺς" "hulle"]
+   ["ἀποτόμως," "streng"]
+   ["ἵνα" "sodat"]
+   ["ὑγιαίνωσιν" "gesond mag wees"]
+   ["ἐν" "in"]
+   ["τῇ" "die"]
+   ["πίστει," "geloof"]],
+  14
+  [["μὴ" "nie"]
+   ["προσέχοντες" "wat hulle ag gee op"]
+   ["Ἰουδαϊκοῖς" "Joodse"]
+   ["μύθοις" "fabels"]
+   ["καὶ" "en"]
+   ["ἐντολαῖς" "gebooie"]
+   ["ἀνθρώπων" "van mense"]
+   ["ἀποστρεφομένων" "wat hulle afwend"]
+   ["τὴν" "die"]
+   ["ἀλήθειαν." "waarheid"]],
+  15
+  [["πάντα" "alle dinge"]
+   ["καθαρὰ" "suiwer"]
+   ["τοῖς" "vir die"]
+   ["καθαροῖς·" "suiweres"]
+   ["τοῖς" "vir die"]
+   ["δὲ" "maar"]
+   ["μεμιαμμένοις" "bevlekes"]
+   ["καὶ" "en"]
+   ["ἀπίστοις" "ongelowiges"]
+   ["οὐδὲν" "niks"]
+   ["καθαρόν," "suiwer"]
+   ["ἀλλὰ" "maar"]
+   ["μεμίανται" "is bevlek"]
+   ["αὐτῶν" "hulle"]
+   ["καὶ" "en"]
+   ["ὁ" "die"]
+   ["νοῦς" "verstand"]
+   ["καὶ" "en"]
+   ["ἡ" "die"]
+   ["συνείδησις." "gewete"]],
+  16
+  [["θεὸν" "God"]
+   ["ὁμολογοῦσιν" "hulle bely"]
+   ["εἰδέναι," "om te ken"]
+   ["τοῖς" "met die"]
+   ["δὲ" "maar"]
+   ["ἔργοις" "werke"]
+   ["ἀρνοῦνται," "verloën hulle"]
+   ["βδελυκτοὶ" "gruwelik"]
+   ["ὄντες" "terwyl hulle is"]
+   ["καὶ" "en"]
+   ["ἀπειθεῖς" "ongehoorsaam"]
+   ["καὶ" "en"]
+   ["πρὸς" "vir"]
+   ["πᾶν" "elke"]
+   ["ἔργον" "werk"]
+   ["ἀγαθὸν" "goed"]
+   ["ἀδόκιμοι." "onbruikbaar"]]}}
